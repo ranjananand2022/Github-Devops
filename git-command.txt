@@ -1,0 +1,15 @@
+ 1git status                                                                                 
+  git add testing.py                                                                         
+  git status                                                                                 
+  git commit -m "added testing file"                                                         
+  git config --global user.email "ranjan.anand.2022@gmail.com"                               
+  git config --global user.name " Ranjan Anand"                                              
+  git status                                                                                 
+  rm testing.py                                                                              
+  ls                                                                                         
+  git restore testing.py                                                                     
+  git status                                                                                 
+git remote add origin https://github.com/ranjananand2022/Github-Devops.git                 
+  git remote -v                                                                              
+  git remote set-url origin http://github.com/ra...
+  git push origin master  
